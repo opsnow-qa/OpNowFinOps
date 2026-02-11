@@ -1,0 +1,13 @@
+# 사용자 ID, PWD
+user:
+  ID: "jieun.baek@bespinglobal.com"
+  PWD: "Test12#$"
+
+# 개발계 환경 : dev, 운영계 환경 : prod
+environment: "prod"
+
+# 테스트 대상 : 회사
+company: "Bespin Global"
+
+# 테스트 대상 : 메뉴
+test_menu: "analytics"

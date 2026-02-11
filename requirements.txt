@@ -1,0 +1,21 @@
+# Playwright
+playwright==1.41.0
+pytest-playwright==0.4.4
+
+# Pytest
+pytest==8.0.0
+pytest-html==4.1.1
+pytest-xdist==3.5.0
+
+# 설정 파일 처리
+PyYAML==6.0.1
+
+# API 호출
+requests==2.31.0
+
+# 엑셀 파일 처리
+pandas==2.2.0
+openpyxl==3.1.2
+
+# 유틸리티
+python-dotenv==1.0.1
